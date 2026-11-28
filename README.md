@@ -1,6 +1,6 @@
 # OpenTUI package index
 
-<a href="https://claw.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://claw.ai/brand/badges/claw-built-with-g-dark-20.svg"><img alt="Built with Claw" src="https://claw.ai/brand/badges/claw-built-with-g-light-20.svg" height="20" /></picture></a>
+<a href="https://claw.sc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://claw.sc/brand/badges/claw-built-with-g-dark-20.svg"><img alt="Built with Claw" src="https://claw.sc/brand/badges/claw-built-with-g-light-20.svg" height="20" /></picture></a>
 
 This repository contains the package entries for
 [opentui.com/packages](https://opentui.com/packages).
